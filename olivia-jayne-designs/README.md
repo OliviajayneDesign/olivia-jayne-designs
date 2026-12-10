@@ -1,11 +1,21 @@
-# Olivia Jayne Designs — Serif Typography & Readability Update
+# Olivia Jayne Designs — Approved Homepage Layout
 
-This update keeps the existing website layout, palette, original OJ monogram, artwork, and project assets.
+This package updates the website to match the approved homepage reference.
 
-Typography changes:
-- Replaces the sans-serif supporting type with Cormorant Garamond, a readable editorial serif.
-- Retains DM Serif Display for expressive display headlines.
-- Enlarges and strengthens navigation, labels, service text, and body copy.
-- Fixes the service-card italic text so it uses cream for clear contrast on all three colour panels.
+## Included
+- The original OJ floral monogram asset, unchanged.
+- The approved olive, slate blue, cream, rust and charcoal palette.
+- Rounded outline navigation links.
+- The slightly smaller Olivia Jayne wordmark and more widely spaced DESIGNS line.
+- The smaller serif tagline: “Thoughtful Design for Modern Brands”.
+- Clear, non-overlapping service labels and a simple outlined View Work link.
+- Responsive styling for desktop, tablet and mobile.
+- Existing work, about, contact and Better Hair Days project content and assets.
 
-Upload the contents of this ZIP to replace the previous website files. Keep the folder structure intact.
+## Updating the existing site
+1. Download and unzip this package.
+2. Open the `oj_serif_readability` folder.
+3. Copy the **contents** of that folder into the root of your existing `olivia-jayne-designs` website repository, replacing the previous site files while keeping the included folder structure (`assets/` and `projects/`). Do not put the whole folder inside another copy of the site folder.
+4. Preview locally, then commit/push to GitHub or deploy using the same Cloudflare workflow you already use. If you are continuing with your previous Wrangler workflow, run `npx wrangler deploy` from the project root.
+
+This is a website source package, not a live deployment. Your published site will change only after you replace the files and deploy through your existing Cloudflare setup.
