@@ -11,3 +11,8 @@ Palette: olive `#746d4a`, slate blue `#727b90`, warm cream `#e5dac8` / paper `#f
 4. Cloudflare Pages should automatically redeploy.
 
 The existing Better Hair Days project page and image assets are retained.
+
+Typography update: DM Serif Display is used for editorial headlines and DM Sans for navigation and body copy for improved legibility. The original OJ monogram and colour palette are unchanged.
+
+
+Navigation readability update: Home, Work, About and Contact now use larger, heavier type with high-contrast warm-cream button backgrounds, clear hover/focus states and improved touch targets. The logo, colour palette and page layout are unchanged.
