@@ -70,3 +70,24 @@ body{font-family:var(--sans);font-weight:500;font-size:16px;line-height:1.6}
 .discipline h3 em,.featured-copy h3 em,.section-heading h2 em,.about-copy h2 em,.contact-section h2 em{font-weight:600}
 @media(max-width:900px){.nav{font-size:14px}.hero-services{font-size:12px}}
 @media(max-width:620px){body{font-size:15px}.nav{font-size:13px}.hero-services{font-size:11px}.studio-label{font-size:10px}.hero-footnote{font-size:9px}.eyebrow,.image-label,.work-note,.discipline>span,.contact-top{font-size:11px}.section-heading>p,.featured-copy p,.about-copy p,.contact-bottom p{font-size:18px}}
+
+
+/* Final requested refinements: serif paragraphs, airy wordmark lockup, unboxed navigation */
+:root{--body-serif:"Lora",Georgia,serif}
+body{font-family:var(--body-serif);font-weight:400}
+/* Keep the display face for the name, and give DESIGNS a little more room below it. */
+.wordmark-lockup h1{margin-bottom:42px;}
+.designs-line{gap:clamp(28px,4.8vw,72px);}
+.designs-line p{letter-spacing:.68em;padding-left:.68em;}
+/* Paragraphs use a sturdy, readable book serif throughout. */
+.intro-band p,.section-heading>p,.featured-copy p,.about-copy p,.contact-bottom p,
+.hero-tagline p,.about-copy .about-note{font-family:var(--body-serif);font-weight:500;line-height:1.58;}
+.section-heading>p,.featured-copy p,.about-copy p,.contact-bottom p{font-size:clamp(17px,1.25vw,20px);}
+.about-copy .about-note{font-size:13px;font-weight:600;letter-spacing:.08em;}
+/* Navigation stays easy to spot, but loses the rectangular button treatment. */
+.nav a,.nav.mobile-open a{min-height:44px;padding:0 2px;background:transparent;border:0;border-radius:0;box-shadow:none;transform:none;}
+.nav a:hover,.nav a:focus-visible{background:transparent;border:0;box-shadow:none;transform:none;color:var(--rust);}
+.nav a:after{left:0;right:0;bottom:3px;height:2px;}
+.nav a:focus-visible{outline:2px solid var(--rust);outline-offset:5px;}
+@media(max-width:900px){.wordmark-lockup h1{margin-bottom:30px;}}
+@media(max-width:620px){.wordmark-lockup h1{margin-bottom:22px;}.designs-line{gap:14px}.designs-line p{letter-spacing:.48em;padding-left:.48em}.nav.mobile-open a{min-height:42px;padding:0 2px;background:transparent;border:0;box-shadow:none;}}
