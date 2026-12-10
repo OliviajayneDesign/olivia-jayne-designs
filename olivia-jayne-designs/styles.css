@@ -139,3 +139,100 @@ body{font-size:17px;line-height:1.72}
  .contact-section:after{width:155px;height:155px;right:5%;bottom:-115px}
  .site-footer{font-size:11px}
 }
+
+
+/* --- Final refinement: clean hero, balanced navigation, richer palette --- */
+.site-header{
+  height:104px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:0 7vw;
+}
+.brand-mark{
+  position:absolute;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%);
+  width:55px;
+  height:76px;
+  z-index:2;
+}
+.site-nav{
+  width:100%;
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  align-items:center;
+  justify-content:initial;
+  gap:0;
+}
+.site-nav a{font-size:13px;letter-spacing:.15em;padding:14px 0;width:max-content}
+.site-nav a:nth-child(1){justify-self:start}
+.site-nav a:nth-child(2){justify-self:center;margin-left:-8px}
+.site-nav a:nth-child(3){justify-self:center;margin-right:-8px}
+.site-nav a:nth-child(4){justify-self:end}
+.hero{padding-top:135px}
+.hero-main{margin-top:135px}
+.hero-kicker{font-size:18px;margin-bottom:26px}
+.hero h1{font-size:clamp(76px,10.4vw,142px);letter-spacing:-.035em}
+.designs-lockup{margin-top:30px}
+.hero-statement{display:none}
+.hero-topline{display:none}
+/* Remove the unwanted cropped-circle ornament, while retaining the palette. */
+.services-section:after{display:none}
+.work-section:before{display:none}
+.about-section:after{display:none}
+.contact-section:before{display:none}
+/* More colour, used in deliberate blocks rather than scattered decoration. */
+.intro-strip{background:var(--slate);color:var(--cream);border:0;min-height:205px}
+.intro-strip p{color:var(--cream)}
+.intro-strip em{color:#e7b99a}
+.intro-ornament{color:#e7b99a}
+.featured-project{background:var(--olive);color:var(--cream)}
+.featured-project:hover{background:#686642}
+.featured-copy .eyebrow{color:#e8c3a7}
+.featured-copy p{color:rgba(244,239,230,.9)}
+.featured-copy h3{color:var(--cream)}
+.featured-copy h3 em{color:#e7b99a}
+.project-link{color:var(--cream);border-color:rgba(244,239,230,.55)}
+.discipline-row{background:#e6d8c8;padding:24px 28px;border-left:5px solid var(--rust)}
+.about-section{background:#dfe0e4}
+.about-side .eyebrow{color:var(--rust)}
+.services-section{background:#f0e5d7}
+.services-list>div:nth-child(odd){background:rgba(119,115,77,.07)}
+.services-list>div:nth-child(even){background:rgba(120,129,150,.08)}
+.services-list>div{padding-inline:18px}
+.contact-section{background:var(--rust)}
+.contact-inner h2 em{color:#e9c6aa}
+.contact-star{color:#e7b99a;opacity:.85}
+.site-footer{background:#34372d;color:var(--cream)}
+.footer-brand{color:var(--cream)}
+.footer-brand img{filter:brightness(0) saturate(100%) invert(88%) sepia(10%) saturate(362%) hue-rotate(343deg) brightness(103%) contrast(91%)}
+.site-footer a:not(.footer-brand){color:#e7b99a}
+@media(max-width:900px){
+ .site-header{padding-inline:5vw}
+ .brand-mark{width:48px;height:68px}
+ .site-nav a{font-size:11px;letter-spacing:.12em}
+ .hero-main{margin-top:135px}
+}
+@media(max-width:640px){
+ .site-header{height:78px;display:grid;grid-template-columns:1fr 48px 1fr;padding:0 6vw}
+ .brand-mark{position:static;transform:none;grid-column:2;grid-row:1;width:40px;height:58px}
+ .menu-toggle{grid-column:3;grid-row:1}
+ .site-nav{width:auto;display:none;position:absolute;top:78px;left:0;right:0;grid-template-columns:1fr;background:var(--cream);padding:18px 7vw 25px;gap:4px;border-top:1px solid var(--line)}
+ .site-nav.open{display:grid}
+ .site-nav a,.site-nav a:nth-child(n){justify-self:start;margin:0;font-size:13px;padding:13px 0}
+ .hero{height:690px;min-height:690px;padding:100px 6vw 40px}
+ .hero-main{margin-top:145px}
+ .hero-kicker{font-size:15px;margin-bottom:22px}
+ .hero h1{font-size:clamp(52px,12vw,78px);letter-spacing:-.045em}
+ .designs-lockup{gap:13px;margin-top:22px}
+ .designs-lockup p{font-size:18px;letter-spacing:.52em;padding-left:.52em}
+ .hero-side-note{bottom:14%}
+ .hero-bottomline{font-size:7px}
+ .intro-strip{min-height:160px;padding:32px 8vw}
+ .featured-project{background:var(--olive)}
+ .discipline-row{padding:20px}
+ .services-list>div{padding:20px 12px}
+ .site-footer{background:#34372d}
+}

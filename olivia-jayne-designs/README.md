@@ -1,15 +1,13 @@
-# Olivia Jayne Designs portfolio
+# Olivia Jayne Designs Portfolio
 
-A responsive static portfolio website for Olivia Jayne, presented as a freelance graphic designer.
+This is the refreshed static portfolio website.
 
-## Preview locally
-Open `index.html` in a browser.
+## Included updates
+- Removed the visible freelance-design label and the “Thoughtful design for modern brands” hero line.
+- Removed cropped circular ornaments and decorative half-circle shapes.
+- Rebalanced the navigation around the original OJ monogram, with a mobile menu.
+- Added more of the established olive, slate blue, rust and cream palette through full-width section colours and project panels.
+- Preserved the original OJ monogram and portfolio content.
 
-## Deploy to Cloudflare Pages
-Upload the contents of this folder as the site root, or commit the folder contents to the root of the connected Git repository. The homepage is `index.html`.
-
-## Design notes
-- Preserves the supplied OJ monogram and existing portfolio imagery.
-- Uses the established olive, slate blue, warm cream, rust and charcoal palette.
-- Removes the duplicate top-left wordmark and replaces studio language with freelance-designer language.
-- Increases type sizes, relaxes display tracking, and adds colour accents and restrained graphic shapes.
+## Deploy
+Upload the contents of this folder to your Cloudflare Pages project, or push the folder contents to the connected Git repository. The homepage is `index.html`.
