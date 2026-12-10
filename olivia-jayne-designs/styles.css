@@ -1,4 +1,4 @@
- :root{--olive:#746d4a;--blue:#727b90;--cream:#e5dac8;--rust:#894923;--charcoal:#453f30;--paper:#f2ecdf;--serif:"DM Serif Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;--line:rgba(69,63,48,.22)}
+ :root{--olive:#746d4a;--blue:#727b90;--cream:#e5dac8;--rust:#894923;--charcoal:#453f30;--paper:#f2ecdf;--serif:"DM Serif Display",Georgia,serif;--sans:"Cormorant Garamond",Georgia,serif;--line:rgba(69,63,48,.22)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--charcoal);font:400 14px/1.6 var(--sans)}a{color:inherit;text-decoration:none}img{max-width:100%;display:block}button{font:inherit}.section-wrap{width:min(1200px,84vw);margin:auto}
 /* Approved reference-inspired opening composition */
 .site-header{position:absolute;z-index:20;top:0;left:0;right:0;height:145px;display:grid;grid-template-columns:1fr 112px 1fr;align-items:center;padding:12px clamp(28px,7.5vw,120px) 0}.nav{display:flex;align-items:center;gap:clamp(18px,3vw,42px);font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.15em;color:var(--charcoal)}.nav-right{justify-content:flex-end}.nav a{position:relative;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 17px;color:var(--charcoal);background:rgba(242,236,223,.96);border:1px solid rgba(69,63,48,.22);border-radius:3px;box-shadow:0 2px 8px rgba(69,63,48,.08);transition:background .2s,border-color .2s,transform .2s}.nav a:after{content:"";position:absolute;left:16px;right:16px;bottom:7px;width:auto;height:2px;background:var(--rust);transform:scaleX(0);transform-origin:left;transition:transform .22s}.nav a:hover,.nav a:focus-visible{background:#fffaf0;border-color:var(--rust);transform:translateY(-1px)}.nav a:hover:after,.nav a.active:after{transform:scaleX(1)}.nav a:focus-visible{outline:2px solid var(--rust);outline-offset:3px}.brand-mark{width:84px;height:108px;display:flex;align-items:center;justify-content:center;justify-self:center}.brand-mark img{width:100%;height:100%;object-fit:contain}.menu-toggle{display:none}
@@ -7,3 +7,66 @@
 @media(max-width:900px){.site-header{height:112px;grid-template-columns:1fr 76px 1fr;padding:8px 5vw 0}.brand-mark{width:65px;height:84px}.nav{gap:14px;font-size:11px;letter-spacing:.13em}.nav a{min-height:40px;padding:0 12px}.hero-content{top:39%;width:88vw}.wordmark-lockup h1{font-size:clamp(70px,13.5vw,130px)}.hero-tagline{left:4%;top:57%;width:155px}.hero-tagline p{font-size:clamp(24px,3.5vw,34px)}.hero-services{right:4%;top:57%;font-size:9px;padding-left:18px;gap:8px}.bottom-blue{left:12%;width:570px}.loop-bottom{left:18%;width:420px}}
 @media(max-width:620px){.site-header{height:86px;display:flex;justify-content:center;padding:7px 6vw 0}.brand-mark{width:56px;height:72px}.nav{display:none}.menu-toggle{display:flex;position:absolute;right:6vw;top:25px;width:38px;height:38px;border:0;background:transparent;flex-direction:column;justify-content:center;gap:6px;z-index:22}.menu-toggle span{width:23px;height:1px;background:var(--charcoal)}.nav.mobile-open{display:flex;position:absolute;top:0;left:0;right:0;padding:105px 9vw 28px;background:var(--paper);flex-direction:column;align-items:flex-start;gap:12px;font-size:13px;z-index:21}.nav.mobile-open a{min-height:44px;padding:0 18px}.hero{height:850px;min-height:850px;max-height:none}.hero-content{top:36%;width:94vw}.wordmark-lockup h1{font-size:clamp(58px,13.3vw,86px);letter-spacing:-.04em;margin-bottom:12px}.designs-line{gap:13px}.designs-line span{width:30px}.designs-line p{font-size:21px;letter-spacing:.36em;padding-left:.36em}.studio-label{font-size:8px;letter-spacing:.28em;margin-top:22px;padding-left:.28em}.hero-tagline{left:7%;top:54%;width:122px}.hero-tagline p{font-size:27px}.little-star{font-size:28px;left:-16px}.hero-services{right:7%;top:55%;gap:7px;padding-left:12px;font-size:8px;letter-spacing:.17em}.hero-cta{bottom:9%;padding:15px 32px;font-size:9px}.hero-footnote{bottom:17px;font-size:6px;letter-spacing:.12em;left:5%;right:5%}.corner-olive{width:270px;height:390px;left:-190px;top:-160px}.corner-blue{width:240px;height:190px;right:-150px;top:110px}.bottom-olive{width:250px;height:130px;left:-100px;bottom:-80px}.bottom-blue{width:390px;height:190px;left:4%;bottom:-120px}.bottom-rust{width:300px;height:160px;right:-100px;bottom:-95px}.loop-top{width:145px;top:4%;left:-20px}.loop-bottom{width:290px;left:9%;bottom:1%}.loop-rust{width:160px;right:2%;bottom:0}.sparkle-right{font-size:40px;right:5%;top:24%}.intro-band{min-height:145px;padding:28px 7vw;gap:15px}.intro-band p{font-size:29px}.work-section{padding-top:78px;padding-bottom:78px}.section-heading{display:block;margin-bottom:34px}.section-heading>p{margin-top:20px}.featured-project{grid-template-columns:1fr}.featured-image{min-height:300px;height:65vw;max-height:440px}.featured-copy{padding:34px 28px 40px}.featured-copy h3{font-size:66px}.discipline-grid{grid-template-columns:1fr;gap:10px}.discipline{min-height:175px}.discipline h3{margin-top:25px}.about-section{padding:75px 0}.about-inner{grid-template-columns:1fr;gap:24px}.about-label{flex-direction:row;justify-content:space-between}.about-copy h2{font-size:62px}.about-copy p{font-size:17px}.about-monogram{width:100px;height:125px;justify-self:start;margin-top:10px}.contact-section{padding-top:80px;padding-bottom:100px}.contact-section h2{font-size:clamp(58px,13vw,90px);margin:42px 0 26px}.contact-bottom{align-items:start;flex-direction:column}.site-footer{padding:30px 6vw;justify-content:space-between}.site-footer>span{order:3;width:100%}.site-footer>small{order:4;text-align:left}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+
+/* Typography refinement: an all-serif editorial system with stronger legibility */
+:root{--sans:"Cormorant Garamond",Georgia,serif}
+body{font-family:var(--sans);font-size:18px;line-height:1.55}
+.nav{font-family:var(--sans);font-size:17px;font-weight:700;letter-spacing:.12em}
+.nav a{min-height:48px;padding:0 19px}
+.studio-label,.hero-services,.hero-footnote,.eyebrow,.image-label,.work-note,
+.discipline>span,.contact-top,.site-footer,.button,.project-cta,.about-copy .about-note{
+  font-family:var(--sans);font-weight:700
+}
+.studio-label{font-size:clamp(13px,1.25vw,17px);letter-spacing:.27em}
+.hero-services{font-size:15px;letter-spacing:.16em;gap:13px}
+.hero-footnote{font-size:11px;letter-spacing:.15em}
+.eyebrow{font-size:13px;letter-spacing:.12em}
+.section-heading>p,.featured-copy p,.about-copy p,.contact-bottom p{font-family:var(--sans);font-size:21px;line-height:1.45;font-weight:500}
+.image-label,.work-note,.discipline>span,.contact-top{font-size:13px;letter-spacing:.12em}
+.project-cta,.button{font-size:13px;letter-spacing:.12em}
+.discipline h3{font-size:clamp(38px,4.1vw,54px);line-height:1.02}
+.discipline h3 em{color:var(--paper)!important;opacity:.96}
+.about-copy .about-note{font-size:14px;letter-spacing:.09em;line-height:1.5}
+.site-footer{font-size:13px;letter-spacing:.06em}
+.footer-brand small{font-family:var(--sans);font-size:11px;letter-spacing:.2em}
+.contact-section h2{line-height:.9}
+.nav a:focus-visible{outline-offset:4px}
+@media(max-width:900px){
+  .nav{font-size:15px}
+  .hero-services{font-size:13px}
+  .studio-label{font-size:12px}
+}
+@media(max-width:620px){
+  .nav.mobile-open{font-size:17px}
+  .hero-services{font-size:12px;letter-spacing:.12em}
+  .studio-label{font-size:10px;letter-spacing:.18em}
+  .hero-footnote{font-size:9px;letter-spacing:.08em}
+  .eyebrow,.image-label,.work-note,.discipline>span,.contact-top{font-size:12px}
+  .section-heading>p,.featured-copy p,.about-copy p,.contact-bottom p{font-size:19px}
+  .project-cta,.button{font-size:12px}
+  .about-copy .about-note{font-size:13px}
+}
+
+
+/* Final type-weight correction: stronger editorial wordmark + confident supporting sans */
+:root{--serif:"Playfair Display",Georgia,serif;--sans:"Montserrat",Arial,sans-serif}
+body{font-family:var(--sans);font-weight:500;font-size:16px;line-height:1.6}
+.wordmark-lockup h1{font-family:var(--serif);font-weight:700;letter-spacing:-.045em}
+.designs-line p{font-family:var(--serif);font-weight:600}
+.hero-tagline p,.intro-band p,.section-heading h2,.featured-copy h3,.about-copy h2,.contact-section h2{font-family:var(--serif);font-weight:600}
+.nav,.studio-label,.hero-services,.hero-footnote,.eyebrow,.image-label,.work-note,.discipline>span,.contact-top,.site-footer,.button,.project-cta,.about-copy .about-note{font-family:var(--sans);font-weight:700}
+.nav{font-size:15px;letter-spacing:.13em}
+.studio-label{font-size:clamp(12px,1.1vw,15px);font-weight:700;letter-spacing:.22em}
+.hero-services{font-size:14px;font-weight:700;letter-spacing:.12em}
+.hero-footnote{font-size:10px;font-weight:600}
+.eyebrow,.image-label,.work-note,.discipline>span,.contact-top{font-size:12px;font-weight:700;letter-spacing:.1em}
+.section-heading>p,.featured-copy p,.about-copy p,.contact-bottom p{font-family:var(--serif);font-size:20px;font-weight:500;line-height:1.5}
+.about-copy .about-note{font-size:12px;font-weight:700;letter-spacing:.08em}
+.project-cta,.button{font-size:12px;font-weight:700;letter-spacing:.1em}
+.site-footer{font-size:11px;font-weight:600}
+.footer-brand{font-family:var(--serif);font-weight:600}
+.discipline h3{font-family:var(--serif);font-weight:600}
+.discipline h3 em,.featured-copy h3 em,.section-heading h2 em,.about-copy h2 em,.contact-section h2 em{font-weight:600}
+@media(max-width:900px){.nav{font-size:14px}.hero-services{font-size:12px}}
+@media(max-width:620px){body{font-size:15px}.nav{font-size:13px}.hero-services{font-size:11px}.studio-label{font-size:10px}.hero-footnote{font-size:9px}.eyebrow,.image-label,.work-note,.discipline>span,.contact-top{font-size:11px}.section-heading>p,.featured-copy p,.about-copy p,.contact-bottom p{font-size:18px}}
