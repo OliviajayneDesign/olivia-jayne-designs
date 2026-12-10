@@ -341,3 +341,17 @@ body{background:var(--cream);color:var(--ink)}
 .contact-star{display:block;width:130px;height:130px;font-size:0;line-height:0}
 .services-list .icon-arrow{font-size:0}
 @media(max-width:640px){.side-star{width:18px;height:18px;flex-basis:18px}.intro-ornament{width:25px;height:25px;flex-basis:25px}.contact-star{width:80px;height:80px}.icon-arrow{width:16px;height:16px;flex-basis:16px}}
+
+
+/* Mobile contact decoration: keep the star clear of the headline. */
+@media (max-width:640px){
+  .contact-section{position:relative}
+  .contact-star{
+    top:auto;
+    right:6%;
+    bottom:7%;
+    width:48px;
+    height:48px;
+    opacity:.55;
+  }
+}
