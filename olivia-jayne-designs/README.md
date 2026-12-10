@@ -1,27 +1,13 @@
-# Olivia Jayne Designs — Editorial Whimsy Refresh
+# Olivia Jayne Designs — Exact Reference Refresh
 
-This is a static website update package for the existing Olivia Jayne Designs site.
+The homepage hero has been rebuilt to closely match the approved reference: centered original OJ monogram in the navigation, oversized Olivia Jayne wordmark, widely tracked DESIGNS line, left editorial tagline, right-side service list, and flowing olive / slate blue / rust shapes. The original supplied monogram file is preserved unchanged at `assets/oj-monogram-rust.png`.
 
-## Design direction
-- Preserves the exact OJ floral monogram artwork supplied by Olivia. The original mark's shape and proportions are unchanged; only its background is made transparent and its fill is recoloured to the approved rust from the palette.
-- Uses the existing brand palette: olive `#746D4A`, dusty slate blue `#727B90`, warm cream `#E5DAC8`, rust `#894923`, and deep charcoal `#453F30`.
-- Editorial serif typography, expressive organic colour fields, subtle line flourishes, generous spacing, and responsive desktop/mobile layouts.
-- No stock-photo filler, mushrooms, or invented portfolio photography. The featured Better Hair Days project uses the supplied project images.
+Palette: olive `#746d4a`, slate blue `#727b90`, warm cream `#e5dac8` / paper `#f2ecdf`, rust `#894923`, charcoal `#453f30`.
 
-## Files
-- `index.html` — refreshed homepage
-- `styles.css` — full responsive design system
-- `script.js` — mobile navigation and small interactions
-- `projects/better-hair-days.html` — matching project case study
-- `assets/` — logo, icons, project images and decorative assets
+## Deploy
+1. Extract this ZIP.
+2. Replace the contents of the GitHub repository connected to Cloudflare Pages with the files in this package. Keep the `assets` and `projects` folders.
+3. Commit the changes to the deployment branch.
+4. Cloudflare Pages should automatically redeploy.
 
-## Preview locally
-Open `index.html` in a browser. Internet access is needed for the Google Fonts; system serif/sans fallbacks are included.
-
-## Deploy to the existing Cloudflare Pages site
-1. Download and extract this ZIP.
-2. In the existing GitHub repository, replace the website files with the files and folders from the extracted package. Keep the folder structure intact.
-3. Commit and push the changes to the branch Cloudflare Pages already deploys from.
-4. Cloudflare Pages should build and publish automatically using the current project settings.
-
-Do not upload the ZIP itself as the website. Extract it first. If your current repository has additional pages or configuration files not included here, keep those files when copying this update.
+The existing Better Hair Days project page and image assets are retained.
