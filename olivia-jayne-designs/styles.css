@@ -355,3 +355,7 @@ body{background:var(--cream);color:var(--ink)}
     opacity:.55;
   }
 }
+
+
+/* Final contrast and service-title refinements */
+.contact-inner h2 em{color:var(--cream)}
