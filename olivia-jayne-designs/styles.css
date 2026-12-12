@@ -359,3 +359,9 @@ body{background:var(--cream);color:var(--ink)}
 
 /* Final contrast and service-title refinements */
 .contact-inner h2 em{color:var(--cream)}
+
+/* About section: use warm beige instead of rust on the slate-blue background. */
+.about-copy h2 em{color:var(--cream)}
+.about-side img{
+  filter:brightness(0) saturate(100%) invert(93%) sepia(8%) saturate(448%) hue-rotate(350deg) brightness(98%) contrast(92%);
+}
