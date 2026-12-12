@@ -365,3 +365,12 @@ body{background:var(--cream);color:var(--ink)}
 .about-side img{
   filter:brightness(0) saturate(100%) invert(93%) sepia(8%) saturate(448%) hue-rotate(350deg) brightness(98%) contrast(92%);
 }
+
+
+/* Final requested update: warm beige accents throughout the slate-blue About section. */
+.about-section .about-copy h2 em,
+.about-section .about-side .eyebrow,
+.about-section .about-copy .text-link,
+.about-section .about-copy .text-link .icon-arrow { color: var(--cream); }
+.about-section .about-copy .text-link { border-color: var(--cream); }
+.about-section .about-side img { filter: none; }
